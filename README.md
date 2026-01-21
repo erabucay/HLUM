@@ -1,2 +1,2 @@
 # HLUM
-harmonized land use mapping 
+Harmonized Land Use Mapping 
